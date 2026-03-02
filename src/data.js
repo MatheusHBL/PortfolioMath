@@ -1,7 +1,7 @@
 export const NAV_LINKS = ['Sobre', 'Habilidades', 'Projetos', 'Contato']
 
 export const STATS = [
-  { value: '5+', label: 'Anos de exp.' },
+  { value: '1+', label: 'Anos de exp.' },
   { value: '40+', label: 'Projetos' },
   { value: '98%', label: 'Satisfação' },
 ]

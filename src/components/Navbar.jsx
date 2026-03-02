@@ -24,7 +24,7 @@ export default function Navbar() {
     >
       {/* Logo */}
       <span className="font-[family-name:var(--font-syne)] font-extrabold text-xl text-[#f59e0b] tracking-tight">
-        ✦ dev.leo
+        ✦ dev.mathe
       </span>
 
       {/* Links */}

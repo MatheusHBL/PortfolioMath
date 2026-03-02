@@ -13,6 +13,7 @@ export default function App() {
     <div className="bg-[#080f1a] min-h-screen text-[#f1f5f9] overflow-x-hidden">
       <Background />
       <Navbar />
+      <main className="max-w-7xl mx-auto px-6">
       <Hero />
       <Divider />
       <About />
@@ -22,6 +23,7 @@ export default function App() {
       <Projects />
       <Divider />
       <Contact />
+      </main>
       <Footer />
     </div>
   )
